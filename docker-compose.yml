@@ -1,0 +1,29 @@
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: mysql-server
+    ports:
+      - "3307:3306"
+    environment:
+      MYSQL_ROOT_PASSWORD: root123
+    volumes:
+      - ./data:/var/lib/mysql-files
+      - mysql-data:/var/lib/mysql
+
+  mcp-server:
+    build: ./mcp-server
+    container_name: mcp-server
+    ports:
+      - "8000:8000"
+    depends_on:
+     - mysql
+    environment:
+     DB_HOST: mysql
+     DB_PORT: 3306
+     DB_USER: mcpuser
+     DB_PASSWORD: mcp123
+     DB_NAME: sql_docker_lab
+  
+volumes:
+  mysql-data:
+      

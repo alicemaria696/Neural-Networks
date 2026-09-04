@@ -1,0 +1,16 @@
+empid,name,deptid,salary,address,doj,role,email,phonenumber
+101,leo,D1001,40000,hyderabad,01-06-2026,Security,leo-in@wifi.com,79685746453
+102,neil,D1002,60000,bangalore,02-06-2026,Security Management,neil-uk@wifi.com,89034567889
+103,noel,D1002,60000,bangalore,01-06-2026,Security Management,noel-uk@wifi.com,85678556700
+104,angel,D1001,45000,hyderabad,04-06-2026,Security,angel-in@wifi.com,88443322901
+105,riya,D1002,65000,bangalore,05-06-2026,Security Management,riya-uk@wifi.com,90844336789
+106,rita,D1002,65000,bangalore,03-06-2026,Security Management,rita-uk@wifi.com,98423567809
+107,dina,D1002,65000,bangalore,03-06-2026,Security Management,dina-uk@wifi.com,76543218890
+108,gita,D1001,45000,hyderabad,04-06-2026,Security,gita-in@wifi.com,96543211120
+109,jiya,D1002,65000,bangalore,05-06-2026,Security Management,jiya-uk@wifi.com,90807774567
+110,kia,D1001,40000,hyderabad,02-06-2026,Security,kia-in@wifi.com,87653425111
+111,liya,D1001,45000,hyderabad,04-06-2026,Security,liya-in@wifi.com,78567943029
+112,mena,D1001,45000,hyderabad,05-06-2026,Security,mena-in@wifi.com,89567432768
+113,nina,D1001,45000,hyderabad,03-06-2026,Security,nina-in@wifi.com,99855432687
+114,piya,D1001,40000,hyderabad,04-06-2026,Security,piya-in@wifi.com,98456732111
+115,sia,D1002,60000,bangalore,01-06-2026,Security Management,sia-uk@wifi.com,89034566666

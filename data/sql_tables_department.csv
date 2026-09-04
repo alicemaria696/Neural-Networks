@@ -1,0 +1,10 @@
+﻿deptid,dept_name,manager,team_size,location
+D1001,IT Security India,raghu,6,India
+D1002,IT Security UK,tony,7,UK
+D1003,HR,ramu,9,India
+D1004,Finance,ravi,6,India
+D1005,Infrastructure,rani,10,UK
+D1006,Data Engineer,rita,9,UK
+D1007,Marketing,raju,8,India
+D1008,Servers,neelam,10,UK
+D1009,Database,banu,11,UK

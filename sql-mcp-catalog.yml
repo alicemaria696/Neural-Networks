@@ -1,0 +1,5 @@
+registry:
+  sql-mcp-server:
+    title: SQL MCP Server
+    type: server
+    image: sql-mcp-server:latest

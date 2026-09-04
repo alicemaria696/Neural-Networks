@@ -1,0 +1,20 @@
+version: 1
+id: sql_lab
+name: sql-lab
+
+servers:
+  - type: image
+    secrets: default
+    image: sql-mcp-server:latest
+    snapshot:
+      server:
+        name: sql-mcp-server
+        type: server
+        image: sql-mcp-server:latest
+        title: SQL MCP Server
+        description: MCP server for querying the SQL Docker lab MySQL database
+        remote: {}
+
+secrets:
+  default:
+    provider: docker-desktop-store
